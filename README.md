@@ -1,2 +1,2 @@
 # Portafolio
-Vamos checando eso pendejo
+Ideas, código y soluciones digitales. Conoce lo que podemos crear
