@@ -280,3 +280,28 @@ h1 { max-width: 660px; margin: 24px 0; font-size: clamp(2.8rem, 5.3vw, 4.7rem); 
     box-shadow: 0 0 18px #00e5ff;
     transform: translateY(-4px);
 }
+
+.instagram-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    margin-left: 10px;
+    border: 1px solid #c026d3;
+    border-radius: 12px;
+    color: #c026d3;
+    transition: 0.3s ease;
+}
+
+.instagram-link svg {
+    width: 27px;
+    height: 27px;
+}
+
+.instagram-link:hover {
+    background: #c026d3;
+    color: #ffffff;
+    box-shadow: 0 0 18px #c026d3;
+    transform: translateY(-4px);
+}
